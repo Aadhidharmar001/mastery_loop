@@ -1,0 +1,8 @@
+# Promotion gates - read by promote.py and verify_m2.py.
+# path is a dotted key into reports/eval.json; op is one of >= <= > <
+gates:
+  - {path: model.auc, op: '>=', threshold: 0.7}
+  - {path: derived.auc_gain_vs_item_mean, op: '>=', threshold: 0.03}
+  - {path: derived.auc_gain_vs_two_way, op: '>=', threshold: 0.0}
+  - {path: recovery.corr_a, op: '>=', threshold: 0.8}
+  - {path: recovery.rmse_b, op: '<=', threshold: 0.35}

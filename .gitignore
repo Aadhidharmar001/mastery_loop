@@ -54,3 +54,7 @@ qdrant-storage/
 
 # ---- Legacy backup ----
 _legacy_archive/
+
+# ---- M2 artifacts ----
+artifacts/
+reports/
